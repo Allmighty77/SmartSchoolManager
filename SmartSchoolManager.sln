@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartSchoolManager", "SmartSchoolManager\SmartSchoolManager.csproj", "{01D076F7-8638-49DF-946A-A9DFB8DD129F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{01D076F7-8638-49DF-946A-A9DFB8DD129F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01D076F7-8638-49DF-946A-A9DFB8DD129F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01D076F7-8638-49DF-946A-A9DFB8DD129F}.Debug|x64.ActiveCfg = Debug|x64
+		{01D076F7-8638-49DF-946A-A9DFB8DD129F}.Debug|x64.Build.0 = Debug|x64
+		{01D076F7-8638-49DF-946A-A9DFB8DD129F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01D076F7-8638-49DF-946A-A9DFB8DD129F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01D076F7-8638-49DF-946A-A9DFB8DD129F}.Release|x64.ActiveCfg = Release|x64
+		{01D076F7-8638-49DF-946A-A9DFB8DD129F}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E7CFE191-00BF-4DA4-A2A4-3E8FFC2CE3E1}
+	EndGlobalSection
+EndGlobal
